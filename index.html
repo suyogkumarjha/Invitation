@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A cinematic proposal. One question. Your move." />
+    <title>A Night Written for Two</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#invitation">Skip to the invitation</a>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+    <div class="aurora-veil" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top">Suyog's Way of Asking Out</a>
+      <a class="header-link" href="#why-us">Why us <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div
+          class="hero-image"
+          role="img"
+          aria-label="Aurora over a still lake at midnight, two figures looking up"
+        ></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="cosmic-gaze" aria-hidden="true">
+          <span class="constellation-eye" data-eye="left">
+            <span class="iris"></span>
+            <span class="pupil"></span>
+            <span class="glint"></span>
+          </span>
+          <span class="constellation-eye" data-eye="right">
+            <span class="iris"></span>
+            <span class="pupil"></span>
+            <span class="glint"></span>
+          </span>
+        </div>
+        <div class="hero-content page-shell">
+          <p class="eyebrow light-eyebrow"><span class="eyebrow-dot"></span> a private proposal</p>
+          <h1 id="hero-title">The universe<br /><em>kept a seat</em><br />for you.</h1>
+          <p class="hero-copy">
+            Not a venue. Not an agenda. Just a night that feels like it was
+            waiting for the two of us to notice it.
+          </p>
+          <a class="button button-primary hero-button" href="#invitation">
+            Open the invitation
+            <span class="button-arrow" aria-hidden="true">↘</span>
+          </a>
+        </div>
+        <div class="hero-note" aria-hidden="true">
+          <span class="orbit-ring"></span>
+          <span>written in<br />starlight</span>
+        </div>
+        <div class="scroll-cue" aria-hidden="true">
+          <span>descend</span>
+          <span class="scroll-line"></span>
+        </div>
+      </section>
+
+      <section class="plea-section" aria-label="A teary invitation to dinner">
+        <div class="plea-card page-shell">
+          <figure class="plea-figure">
+            <img
+              class="plea-gif"
+              src="assets/dinner-plea.gif"
+              alt="Teary eyes blinking and welling up, asking you to dinner"
+              width="420"
+              height="420"
+            />
+            <img
+              class="plea-still"
+              src="assets/dinner-plea-still.png"
+              alt=""
+              width="420"
+              height="420"
+              hidden
+            />
+            <span class="plea-bubble" aria-hidden="true">dinner… please?</span>
+          </figure>
+          <div class="plea-copy">
+            <p class="eyebrow">
+              <span class="eyebrow-number">00</span>
+              <span class="eyebrow-rule"></span>
+              the look
+            </p>
+            <h2>These eyes.<br /><em>That dinner.</em></h2>
+            <p>The cinematic part was the sky. This is the actual question, with feelings included.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="reasons section page-shell" id="why-us" aria-labelledby="reasons-title">
+        <div class="section-heading">
+          <p class="eyebrow">
+            <span class="eyebrow-number">01</span>
+            <span class="eyebrow-rule"></span>
+            the case
+          </p>
+          <h2 id="reasons-title">Why this night<br /><em>belongs to us.</em></h2>
+        </div>
+        <div class="reasons-grid">
+          <article class="reason-card reason-card-featured">
+            <div class="card-topline"><span>01</span><span class="card-icon" aria-hidden="true">✦</span></div>
+            <div class="orbit-art" aria-hidden="true">
+              <span class="orbit-core"></span>
+              <span class="orbit-path path-a"><span class="orbit-moon"></span></span>
+              <span class="orbit-path path-b"><span class="orbit-moon moon-b"></span></span>
+            </div>
+            <h3>Time slows down<br />when <em>you’re here.</em></h3>
+            <p>Hours feel like minutes. Minutes feel like a secret we get to keep.</p>
+            <span class="card-tag">undivided attention</span>
+          </article>
+
+          <article class="reason-card">
+            <div class="card-topline"><span>02</span><span class="card-icon" aria-hidden="true">☽</span></div>
+            <div class="spark-art" aria-hidden="true">
+              <span class="spark spark-one"></span>
+              <span class="spark spark-two"></span>
+              <span class="spark spark-three"></span>
+            </div>
+            <h3>Conversation<br />that <em>lingers.</em></h3>
+            <p>The kind that starts over dinner and accidentally becomes the whole night.</p>
+            <span class="card-tag">no small talk</span>
+          </article>
+
+          <article class="reason-card">
+            <div class="card-topline"><span>03</span><span class="card-icon" aria-hidden="true">♡</span></div>
+            <div class="pulse-art" aria-hidden="true">
+              <span class="pulse-ring"></span>
+              <span class="pulse-heart">♡</span>
+            </div>
+            <h3>A night you’ll<br /><em>replay.</em></h3>
+            <p>Not because it was loud. Because it felt like the start of something.</p>
+            <span class="card-tag">worth remembering</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="invitation-section section page-shell" id="invitation" aria-labelledby="invitation-title">
+        <div class="invitation-layout">
+          <div class="invitation-copy">
+            <p class="eyebrow">
+              <span class="eyebrow-number">02</span>
+              <span class="eyebrow-rule"></span>
+              the question
+            </p>
+            <h2 id="invitation-title">Will you go out<br />with <em>me?</em></h2>
+            <p class="invitation-intro">
+              One evening. Your choice of when. I’ll bring the night —
+              you just have to say yes.
+            </p>
+            <div class="date-details" aria-label="Date details">
+              <div class="detail-row">
+                <span class="detail-icon" aria-hidden="true">⌖</span>
+                <div>
+                  <span class="detail-label">where</span>
+                  <strong>Wherever the night feels right</strong>
+                </div>
+              </div>
+              <div class="detail-row">
+                <span class="detail-icon" aria-hidden="true">◷</span>
+                <div>
+                  <span class="detail-label">when</span>
+                  <strong>You pick the moment</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="choice-card">
+            <div class="choice-orbit" aria-hidden="true"></div>
+            <div class="choice-card-top">
+              <span class="choice-label">a very important choice</span>
+              <span class="tiny-star" aria-hidden="true">✦</span>
+            </div>
+            <p class="choice-prompt">Should we make<br />this official?</p>
+            <div class="choice-stage" id="choice-stage">
+              <button class="button button-primary yes-button" id="yes-button" type="button">
+                Yes, I’m in
+                <span class="button-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="button no-button" id="no-button" type="button">Hmm, no</button>
+            </div>
+            <p class="choice-hint" id="choice-status" role="status" aria-live="polite">
+              One of these buttons has a habit of vanishing into the dark.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-section section page-shell" aria-labelledby="closing-title">
+        <div class="closing-sticker" aria-hidden="true">
+          <span class="sticker-star">✦</span>
+          <span class="sticker-word">fingers<br />crossed</span>
+        </div>
+        <div>
+          <p class="eyebrow">
+            <span class="eyebrow-number">03</span>
+            <span class="eyebrow-rule"></span>
+            a promise
+          </p>
+          <h2 id="closing-title">Say yes.<br /><em>I’ll handle the rest.</em></h2>
+        </div>
+        <p class="closing-note">Composed under a borrowed sky<br />and an unreasonable amount of hope.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer page-shell">
+      <span>Suyog's Way of Asking Out</span>
+      <span>© forever rooting for a yes</span>
+    </footer>
+
+    <dialog class="calendar-dialog" id="calendar-dialog" aria-labelledby="dialog-title">
+      <form class="calendar-form" id="calendar-form">
+        <button class="dialog-close" id="dialog-close" type="button" aria-label="Close date picker">×</button>
+        <div class="dialog-star" aria-hidden="true">✦</div>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> you said yes</p>
+        <h2 id="dialog-title">Pick our<br /><em>night.</em></h2>
+        <p class="dialog-intro">Choose a date and a time. I’ll take it from there.</p>
+
+        <div class="calendar-widget" aria-label="Choose a date">
+          <div class="calendar-nav">
+            <button type="button" id="prev-month" aria-label="Previous month">‹</button>
+            <p class="calendar-month" id="calendar-month"></p>
+            <button type="button" id="next-month" aria-label="Next month">›</button>
+          </div>
+          <div class="calendar-weekdays" aria-hidden="true">
+            <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+          </div>
+          <div class="calendar-grid" id="calendar-grid" role="grid" aria-label="Dates"></div>
+        </div>
+
+        <fieldset class="time-field">
+          <legend>Time</legend>
+          <div class="time-chips" id="time-chips">
+            <button type="button" class="time-chip" data-time="18:00">6:00 PM</button>
+            <button type="button" class="time-chip" data-time="19:00">7:00 PM</button>
+            <button type="button" class="time-chip" data-time="19:30">7:30 PM</button>
+            <button type="button" class="time-chip" data-time="20:00">8:00 PM</button>
+            <button type="button" class="time-chip" data-time="20:30">8:30 PM</button>
+            <button type="button" class="time-chip" data-time="21:00">9:00 PM</button>
+          </div>
+        </fieldset>
+
+        <input id="date-input" name="date" type="hidden" />
+        <input id="time-input" name="time" type="hidden" />
+        <p class="form-error" id="form-error" role="alert" hidden>Pick a date and a time first.</p>
+
+        <button class="button button-primary dialog-submit" type="submit">
+          Lock it in <span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+        <p class="dialog-footnote">A night, a table, and whatever comes after.</p>
+      </form>
+    </dialog>
+
+    <div
+      class="confirmation"
+      id="confirmation"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="confirmation-title"
+      hidden
+    >
+      <div class="confirmation-card">
+        <div class="confetti" aria-hidden="true">
+          <span>✦</span><span>♡</span><span>✦</span><span>•</span>
+        </div>
+        <div class="confirmation-star" aria-hidden="true">✦</div>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> it’s a date</p>
+        <h2 id="confirmation-title">Best. Decision.<br /><em>Ever.</em></h2>
+        <p id="confirmation-message">I’ll see you there.</p>
+        <button class="button button-primary" id="confirmation-close" type="button">
+          Can’t wait <span class="button-arrow" aria-hidden="true">♡</span>
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
